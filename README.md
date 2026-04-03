@@ -238,35 +238,6 @@ The application will be available at **http://localhost:3000**
 
 ---
 
-## 🌍 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. **Push to GitHub:**
-   ```bash
-   git add .
-   git commit -m "feat: One Health platform ready for deployment"
-   git remote set-url origin https://github.com/mithun-1318/One-Health.git
-   git push -u origin main
-   ```
-
-2. **Connect to Vercel:**
-   - Visit [vercel.com](https://vercel.com) and sign in with GitHub
-   - Click **"Add New Project"**
-   - Import the `mithun-1318/One-Health` repository
-   - Framework Preset: **Next.js** (auto-detected)
-
-3. **Set Environment Variables in Vercel:**
-   - Go to **Project Settings → Environment Variables**
-   - Add: `MONGODB_URI` = `your_mongodb_atlas_connection_string`
-
-4. **Deploy:**
-   - Click **Deploy** — Vercel handles the rest automatically!
-
-> ⚠️ **Important:** For Vercel deployment, use a **MongoDB Atlas** connection string (not localhost). Create a free cluster at [mongodb.com/atlas](https://www.mongodb.com/atlas).
-
----
-
 ## 📈 Scalability & Future Roadmap
 
 | Feature | Status | Description |
@@ -326,12 +297,6 @@ The application will be available at **http://localhost:3000**
     </td>
   </tr>
 </table>
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 

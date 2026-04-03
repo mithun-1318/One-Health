@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'MedVet One-Health | Unified Healthcare for Humans & Pets',
+  title: 'One Health One-Health | Unified Healthcare for Humans & Pets',
   description: 'India\'s first integrated telemedicine platform connecting human healthcare and veterinary services under one roof. Consult doctors, order medicines, and manage health records seamlessly.',
   keywords: 'telemedicine, healthcare, veterinary, one health, doctor consultation, pet care, medicine delivery',
 };

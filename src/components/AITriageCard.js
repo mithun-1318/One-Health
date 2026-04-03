@@ -43,7 +43,7 @@ export default function AITriageCard() {
       <div style={{ position: 'relative', zIndex: 1 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
           <span style={{ fontSize: '24px' }}>✨</span>
-          <h3 style={{ fontSize: '18px', fontWeight: 800, margin: 0 }}>MedVet AI Triage</h3>
+          <h3 style={{ fontSize: '18px', fontWeight: 800, margin: 0 }}>One Health AI Triage</h3>
         </div>
         <p style={{ fontSize: '14px', opacity: 0.9, marginBottom: '20px' }}>Describe your or your pet's symptoms for an instant AI assessment.</p>
         

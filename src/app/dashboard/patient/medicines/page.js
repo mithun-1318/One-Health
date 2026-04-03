@@ -95,7 +95,7 @@ export default function MedicinesPage() {
         <div style={{ position: 'absolute', top: '-30px', right: '-30px', width: '120px', height: '120px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)' }}></div>
         <div>
           <div style={{ fontSize: '20px', fontWeight: 800, marginBottom: '4px' }}>🎉 First Order Offer!</div>
-          <div style={{ fontSize: '14px', opacity: 0.9 }}>Get 15% off on your first medicine order. Use code: MEDVET15</div>
+          <div style={{ fontSize: '14px', opacity: 0.9 }}>Get 15% off on your first medicine order. Use code: ONEHEALTH15</div>
         </div>
         <div style={{ fontSize: '32px', fontWeight: 900, opacity: 0.9 }}>15% OFF</div>
       </div>

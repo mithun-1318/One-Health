@@ -41,9 +41,9 @@ export default function HomePage() {
   ];
 
   const testimonials = [
-    { name: 'Ananya K.', role: 'Patient', text: 'MedVet made it so easy to manage both my health and my dog\'s health from one app. The video consultation was seamless!', rating: 5 },
+    { name: 'Ananya K.', role: 'Patient', text: 'One Health made it so easy to manage both my health and my dog\'s health from one app. The video consultation was seamless!', rating: 5 },
     { name: 'Dr. Sanjay P.', role: 'Cardiologist', text: 'As a doctor, the platform helps me manage my patients efficiently. The queue system is a game-changer.', rating: 5 },
-    { name: 'Meera R.', role: 'Pet Parent', text: 'Finding a good vet was always a struggle. MedVet connected me with Dr. Sneha who saved my cat\'s life!', rating: 5 },
+    { name: 'Meera R.', role: 'Pet Parent', text: 'Finding a good vet was always a struggle. One Health connected me with Dr. Sneha who saved my cat\'s life!', rating: 5 },
   ];
 
   return (
@@ -68,7 +68,7 @@ export default function HomePage() {
               fontSize: '20px',
             }}>🏥</div>
             <div>
-              <span style={{ fontWeight: 800, fontSize: '20px', letterSpacing: '-0.02em' }}>MedVet</span>
+              <span style={{ fontWeight: 800, fontSize: '20px', letterSpacing: '-0.02em' }}>One Health</span>
               <span style={{ fontSize: '11px', color: '#6366f1', marginLeft: '6px', fontWeight: 600 }}>ONE-HEALTH</span>
             </div>
           </Link>
@@ -222,7 +222,7 @@ export default function HomePage() {
                   <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ef4444' }}></div>
                   <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#f59e0b' }}></div>
                   <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#22c55e' }}></div>
-                  <span style={{ marginLeft: '8px', fontSize: '12px', color: '#64748b' }}>MedVet Dashboard</span>
+                  <span style={{ marginLeft: '8px', fontSize: '12px', color: '#64748b' }}>One Health Dashboard</span>
                 </div>
                 <div style={{ padding: '20px', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
                   {[
@@ -490,7 +490,7 @@ export default function HomePage() {
             Ready to Transform Your Healthcare?
           </h2>
           <p style={{ fontSize: '18px', color: '#a5b4fc', marginBottom: '40px', lineHeight: 1.7 }}>
-            Join 50,000+ users who trust MedVet for their healthcare needs. Start your journey today — it&apos;s free!
+            Join 50,000+ users who trust One Health for their healthcare needs. Start your journey today — it&apos;s free!
           </p>
           <div style={{ display: 'flex', gap: '16px', justifyContent: 'center' }}>
             <Link href="/register" style={{
@@ -526,7 +526,7 @@ export default function HomePage() {
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>🏥</div>
-              <span style={{ fontWeight: 800, fontSize: '18px' }}>MedVet <span style={{ color: '#6366f1', fontSize: '12px' }}>ONE-HEALTH</span></span>
+              <span style={{ fontWeight: 800, fontSize: '18px' }}>One Health <span style={{ color: '#6366f1', fontSize: '12px' }}>ONE-HEALTH</span></span>
             </div>
             <p style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.7, maxWidth: '300px' }}>
               Bridging human healthcare and veterinary services with cutting-edge technology. Making health accessible for everyone.
@@ -551,7 +551,7 @@ export default function HomePage() {
         <div className="home-footer-bottom" style={{
           maxWidth: '1280px', margin: '0 auto', paddingTop: '24px',
         }}>
-          <div style={{ fontSize: '13px', color: '#475569' }}>© 2026 MedVet One-Health. All rights reserved.</div>
+          <div style={{ fontSize: '13px', color: '#475569' }}>© 2026 One Health One-Health. All rights reserved.</div>
           <div style={{ display: 'flex', gap: '16px', fontSize: '13px', color: '#475569' }}>
             <span>Made with ❤️ in India</span>
           </div>

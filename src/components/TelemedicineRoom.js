@@ -48,7 +48,7 @@ export default function TelemedicineRoom({ doctorName = 'Doctor', patientName = 
             {callStatus === 'connected' ? '📞' : '⏳'}
           </div>
           <div>
-            <div style={{ color: 'white', fontWeight: 600, fontSize: '18px' }}>MedVet Secure Video Consult</div>
+            <div style={{ color: 'white', fontWeight: 600, fontSize: '18px' }}>One Health Secure Video Consult</div>
             <div style={{ color: '#94a3b8', fontSize: '14px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: callStatus === 'connected' ? '#10b981' : '#f59e0b' }}></span>
               {callStatus === 'connecting' && 'Connecting to secure server...'}

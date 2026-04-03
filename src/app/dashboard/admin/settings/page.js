@@ -36,10 +36,10 @@ export default function AdminSettingsPage() {
   const [saved, setSaved] = useState(false);
 
   const [settings, setSettings] = useState({
-    siteName: 'MedVet One-Health',
+    siteName: 'One Health One-Health',
     siteTagline: 'India\'s First Unified Healthcare Platform',
-    supportEmail: 'support@medvet.health',
-    supportPhone: '+91 1800-MEDVET',
+    supportEmail: 'support@onehealth.health',
+    supportPhone: '+91 1800-ONEHEALTH',
     timezone: 'Asia/Kolkata',
     currency: 'INR',
     language: 'en',
@@ -311,7 +311,7 @@ export default function AdminSettingsPage() {
                   <div style={{ padding: '20px', borderRadius: '12px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
                     <div style={{ fontSize: '14px', fontWeight: 600, color: '#15803d', marginBottom: '12px' }}>💳 Active Payment Gateways</div>
                     <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-                      {['Razorpay', 'UPI (GPay/PhonePe)', 'Cards (Visa/MC)', 'Net Banking', 'MedVet Wallet'].map((method, i) => (
+                      {['Razorpay', 'UPI (GPay/PhonePe)', 'Cards (Visa/MC)', 'Net Banking', 'One Health Wallet'].map((method, i) => (
                         <span key={i} style={{ padding: '6px 14px', borderRadius: '999px', background: 'white', border: '1px solid #bbf7d0', fontSize: '12px', fontWeight: 600, color: '#15803d' }}>✅ {method}</span>
                       ))}
                     </div>

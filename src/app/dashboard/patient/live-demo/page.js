@@ -96,7 +96,7 @@ export default function PatientLiveDemoPage() {
 
   const medicineTrackerSteps = [
     { icon: '💊', label: 'Prescription Verified', time: 'Done' },
-    { icon: '📦', label: 'Packed & Dispatched', sublabel: 'From MedVet Pharmacy Hub' },
+    { icon: '📦', label: 'Packed & Dispatched', sublabel: 'From One Health Pharmacy Hub' },
     { icon: '🚚', label: 'Out for Delivery', sublabel: `ETA: ${demo.getMedicineETA ? demo.getMedicineETA() : '...'}`, detail: 'Delivery partner is on the way' },
     { icon: '📬', label: 'Delivered', time: '' },
   ];
@@ -116,7 +116,7 @@ export default function PatientLiveDemoPage() {
             animation: 'float 3s ease-in-out infinite',
           }}>🎯</div>
           <h1 style={{ fontSize: '32px', fontWeight: 900, color: '#0f172a', marginBottom: '12px' }}>
-            MedVet Live Demo
+            One Health Live Demo
           </h1>
           <p style={{ fontSize: '16px', color: '#64748b', marginBottom: '32px', lineHeight: 1.6, maxWidth: '500px', margin: '0 auto 32px' }}>
             Experience the complete healthcare journey — from finding a doctor to medicine delivery — in a fully interactive live demo.
@@ -482,7 +482,7 @@ export default function PatientLiveDemoPage() {
               <div style={{ background: 'linear-gradient(135deg, #0f172a, #1e1b4b)', padding: '20px 24px', color: 'white' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                   <div>
-                    <div style={{ fontSize: '18px', fontWeight: 800 }}>MedVet Rx</div>
+                    <div style={{ fontSize: '18px', fontWeight: 800 }}>One Health Rx</div>
                     <div style={{ fontSize: '12px', opacity: 0.7 }}>{new Date().toLocaleDateString('en-IN')}</div>
                   </div>
                   <div style={{ textAlign: 'right' }}>
@@ -569,7 +569,7 @@ export default function PatientLiveDemoPage() {
             <LiveTracker
               title="Medicine Delivery"
               subtitle={demo.medicineOrder?.id}
-              entityName="MedVet Delivery Partner"
+              entityName="One Health Delivery Partner"
               entityIcon="🛵"
               accentColor="#f59e0b"
               steps={medicineTrackerSteps}

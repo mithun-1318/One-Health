@@ -18,13 +18,15 @@ export default function LoginPage() {
     setError('');
     setLoading(true);
     
-    const result = await login(email, password);
-    if (result.success) {
-      router.push(getDashboardPath(result.user.role));
-    } else {
-      setError(result.error);
-    }
-    setLoading(false);
+    setTimeout(() => {
+      const result = login(email, password);
+      if (result.success) {
+        router.push(getDashboardPath(result.user.role));
+      } else {
+        setError(result.error);
+      }
+      setLoading(false);
+    }, 800);
   };
 
   const quickLogin = (email, password) => {
@@ -43,7 +45,7 @@ export default function LoginPage() {
         <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '48px', textDecoration: 'none', color: 'white' }}>
           <div style={{ width: '44px', height: '44px', borderRadius: '12px', background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '22px' }}>🏥</div>
           <div>
-            <span style={{ fontWeight: 800, fontSize: '24px' }}>MedVet</span>
+            <span style={{ fontWeight: 800, fontSize: '24px' }}>One Health</span>
             <span style={{ fontSize: '12px', color: '#6366f1', marginLeft: '6px', fontWeight: 600 }}>ONE-HEALTH</span>
           </div>
         </Link>
@@ -183,7 +185,7 @@ export default function LoginPage() {
             {[
               { label: '👤 Patient Demo', email: 'rahul@demo.com', pass: 'demo123', color: '#6366f1' },
               { label: '👨‍⚕️ Doctor Demo', email: 'arun@demo.com', pass: 'demo123', color: '#14b8a6' },
-              { label: '🔑 Admin Demo', email: 'admin@medvet.com', pass: 'admin123', color: '#f43f5e' },
+              { label: '🔑 Admin Demo', email: 'admin@onehealth.com', pass: 'admin123', color: '#f43f5e' },
             ].map((item, i) => (
               <button key={i} onClick={() => quickLogin(item.email, item.pass)}
                 style={{

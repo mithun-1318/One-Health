@@ -42,7 +42,7 @@ export default function DoctorConsultationsPage() {
       <div style={{ position: 'fixed', inset: 0, background: '#0f172a', zIndex: 9999, display: 'flex', flexDirection: 'column' }}>
         {/* Top Bar */}
         <div style={{ padding: '16px 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'rgba(0,0,0,0.5)' }}>
-          <div style={{ color: 'white', fontWeight: 700, fontSize: '18px' }}>MedVet Meet • Consultation with Rahul Sharma</div>
+          <div style={{ color: 'white', fontWeight: 700, fontSize: '18px' }}>One Health Meet • Consultation with Rahul Sharma</div>
           <div style={{ color: '#ef4444', fontWeight: 600 }}>04:23</div>
         </div>
 

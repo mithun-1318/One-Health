@@ -44,7 +44,7 @@ export default function RegisterPage() {
       }}>
         <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '32px', textDecoration: 'none', color: 'white' }}>
           <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>🏥</div>
-          <span style={{ fontWeight: 800, fontSize: '18px' }}>MedVet</span>
+          <span style={{ fontWeight: 800, fontSize: '18px' }}>One Health</span>
         </Link>
 
         {/* Progress Steps */}
@@ -67,7 +67,7 @@ export default function RegisterPage() {
         {step === 1 && (
           <div style={{ animation: 'fadeIn 0.3s ease-out' }}>
             <h2 style={{ fontSize: '24px', fontWeight: 800, color: 'white', marginBottom: '8px' }}>Create Account</h2>
-            <p style={{ fontSize: '14px', color: '#64748b', marginBottom: '28px' }}>Choose how you want to use MedVet</p>
+            <p style={{ fontSize: '14px', color: '#64748b', marginBottom: '28px' }}>Choose how you want to use One Health</p>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '12px', marginBottom: '24px' }}>
               {[
                 { value: 'patient', icon: '👤', label: 'Patient', desc: 'Book appointments & manage health' },
@@ -270,7 +270,7 @@ export default function RegisterPage() {
               <label style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', cursor: 'pointer', marginBottom: '20px' }}>
                 <input type="checkbox" style={{ accentColor: '#6366f1', marginTop: '2px' }} />
                 <span style={{ fontSize: '12px', color: '#64748b', lineHeight: 1.5 }}>
-                  I agree to MedVet&apos;s <a href="#" style={{ color: '#818cf8' }}>Terms of Service</a> and <a href="#" style={{ color: '#818cf8' }}>Privacy Policy</a>. I understand that my data will be handled in accordance with HIPAA and Indian data protection regulations.
+                  I agree to One Health&apos;s <a href="#" style={{ color: '#818cf8' }}>Terms of Service</a> and <a href="#" style={{ color: '#818cf8' }}>Privacy Policy</a>. I understand that my data will be handled in accordance with HIPAA and Indian data protection regulations.
                 </span>
               </label>
             </div>

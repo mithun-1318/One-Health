@@ -55,7 +55,7 @@ export default function PaymentModal({
   const methods = [
     { id: 'upi', label: 'UPI', icon: '📱', desc: 'GPay / PhonePe / Paytm' },
     { id: 'card', label: 'Card', icon: '💳', desc: 'Credit / Debit Card' },
-    { id: 'wallet', label: 'MedVet Wallet', icon: '👛', desc: 'Balance: ₹2,450' },
+    { id: 'wallet', label: 'One Health Wallet', icon: '👛', desc: 'Balance: ₹2,450' },
     { id: 'netbanking', label: 'Net Banking', icon: '🏦', desc: 'All Major Banks' },
   ];
 
@@ -157,7 +157,7 @@ export default function PaymentModal({
             </button>
 
             <div style={{ textAlign: 'center', marginTop: '12px', fontSize: '11px', color: '#94a3b8' }}>
-              🔒 Secured by MedVet Pay • 256-bit SSL Encrypted
+              🔒 Secured by One Health Pay • 256-bit SSL Encrypted
             </div>
           </>
         )}

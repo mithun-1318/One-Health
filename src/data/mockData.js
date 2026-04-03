@@ -1,5 +1,5 @@
 // ============================
-// MedVet One-Health Mock Data
+// One Health One-Health Mock Data
 // ============================
 
 export const MOCK_USERS = {
@@ -282,7 +282,7 @@ export const MOCK_USERS = {
     {
       id: 'ADM001',
       name: 'Admin User',
-      email: 'admin@medvet.com',
+      email: 'admin@onehealth.com',
       password: 'admin123',
       phone: '+91 99999 00000',
       role: 'admin',
@@ -491,7 +491,7 @@ export const MOCK_ORDERS = [
 ];
 
 export const CHATBOT_RESPONSES = {
-  greeting: "👋 Hello! I'm MedVet AI Assistant. How can I help you today? Please select an option below:",
+  greeting: "👋 Hello! I'm One Health AI Assistant. How can I help you today? Please select an option below:",
   options: [
     {
       id: 'find_doctor',
@@ -527,14 +527,14 @@ export const CHATBOT_RESPONSES = {
       response: "What would you like to do with your account?",
       subOptions: [
         { id: 'profile', label: '👤 Update Profile', response: "To update your profile:\n\n1. Go to **Dashboard** → **Settings**\n2. Update your personal information\n3. Add/edit medical history\n4. Manage your pets' profiles\n5. Save changes\n\n📸 You can also upload a profile photo and manage notification preferences." },
-        { id: 'payments', label: '💳 Payment & Billing', response: "**Payment Options:**\n• UPI (GPay, PhonePe, Paytm)\n• Credit/Debit Cards\n• Net Banking\n• MedVet Wallet\n\n**Billing:**\n• View all past invoices in Dashboard → Billing\n• Download receipts for insurance claims\n• Set up auto-pay for subscriptions" },
-        { id: 'subscription', label: '👑 Subscription Plans', response: "**MedVet Premium Plans:**\n\n🥈 **Silver - ₹499/month**\n• 2 free consultations\n• 10% medicine discount\n• Priority queue\n\n🥇 **Gold - ₹999/month**\n• 5 free consultations\n• 20% medicine discount\n• Priority queue + Video\n• Family coverage (4 members)\n\n💎 **Platinum - ₹1999/month**\n• Unlimited consultations\n• 30% medicine discount\n• 24/7 Priority support\n• Family + Pets coverage\n• Home visit option" },
+        { id: 'payments', label: '💳 Payment & Billing', response: "**Payment Options:**\n• UPI (GPay, PhonePe, Paytm)\n• Credit/Debit Cards\n• Net Banking\n• One Health Wallet\n\n**Billing:**\n• View all past invoices in Dashboard → Billing\n• Download receipts for insurance claims\n• Set up auto-pay for subscriptions" },
+        { id: 'subscription', label: '👑 Subscription Plans', response: "**One Health Premium Plans:**\n\n🥈 **Silver - ₹499/month**\n• 2 free consultations\n• 10% medicine discount\n• Priority queue\n\n🥇 **Gold - ₹999/month**\n• 5 free consultations\n• 20% medicine discount\n• Priority queue + Video\n• Family coverage (4 members)\n\n💎 **Platinum - ₹1999/month**\n• Unlimited consultations\n• 30% medicine discount\n• 24/7 Priority support\n• Family + Pets coverage\n• Home visit option" },
       ]
     },
     {
       id: 'about',
-      label: 'ℹ️ About MedVet',
-      response: "**MedVet One-Health** is India's first integrated healthcare platform for both humans and animals.\n\n🏆 **Key Features:**\n• Unified health platform\n• AI-powered diagnostics\n• Real-time queue management\n• Video & in-person consultations\n• Medicine delivery\n• Health record management\n• Multi-language support\n\n📊 **Stats:**\n• 50,000+ patients served\n• 500+ verified doctors\n• 100+ cities covered\n• 4.8⭐ average rating\n\nFounded in 2025, we're on a mission to make healthcare accessible for everyone — humans and pets alike! 🐾",
+      label: 'ℹ️ About One Health',
+      response: "**One Health One-Health** is India's first integrated healthcare platform for both humans and animals.\n\n🏆 **Key Features:**\n• Unified health platform\n• AI-powered diagnostics\n• Real-time queue management\n• Video & in-person consultations\n• Medicine delivery\n• Health record management\n• Multi-language support\n\n📊 **Stats:**\n• 50,000+ patients served\n• 500+ verified doctors\n• 100+ cities covered\n• 4.8⭐ average rating\n\nFounded in 2025, we're on a mission to make healthcare accessible for everyone — humans and pets alike! 🐾",
     }
   ]
 };
@@ -586,14 +586,14 @@ export const ADMIN_STATS = {
 export function initializeMockData() {
   if (typeof window === 'undefined') return;
   
-  if (!localStorage.getItem('medvet_initialized')) {
-    localStorage.setItem('medvet_users', JSON.stringify(MOCK_USERS));
-    localStorage.setItem('medvet_appointments', JSON.stringify(MOCK_APPOINTMENTS));
-    localStorage.setItem('medvet_prescriptions', JSON.stringify(MOCK_PRESCRIPTIONS));
-    localStorage.setItem('medvet_queue', JSON.stringify(MOCK_QUEUE));
-    localStorage.setItem('medvet_medicines', JSON.stringify(MOCK_MEDICINES));
-    localStorage.setItem('medvet_orders', JSON.stringify(MOCK_ORDERS));
-    localStorage.setItem('medvet_admin_stats', JSON.stringify(ADMIN_STATS));
-    localStorage.setItem('medvet_initialized', 'true');
+  if (!localStorage.getItem('onehealth_initialized')) {
+    localStorage.setItem('onehealth_users', JSON.stringify(MOCK_USERS));
+    localStorage.setItem('onehealth_appointments', JSON.stringify(MOCK_APPOINTMENTS));
+    localStorage.setItem('onehealth_prescriptions', JSON.stringify(MOCK_PRESCRIPTIONS));
+    localStorage.setItem('onehealth_queue', JSON.stringify(MOCK_QUEUE));
+    localStorage.setItem('onehealth_medicines', JSON.stringify(MOCK_MEDICINES));
+    localStorage.setItem('onehealth_orders', JSON.stringify(MOCK_ORDERS));
+    localStorage.setItem('onehealth_admin_stats', JSON.stringify(ADMIN_STATS));
+    localStorage.setItem('onehealth_initialized', 'true');
   }
 }

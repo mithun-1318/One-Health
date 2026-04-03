@@ -1,6 +1,6 @@
 'use client';
 import { createContext, useContext, useState, useEffect } from 'react';
-import { initializeMockData } from '@/data/mockData';
+import { MOCK_USERS, initializeMockData } from '@/data/mockData';
 
 const AuthContext = createContext(null);
 
@@ -10,62 +10,29 @@ export function AuthProvider({ children }) {
 
   useEffect(() => {
     initializeMockData();
-    const stored = localStorage.getItem('medvet_current_user');
+    const stored = localStorage.getItem('onehealth_current_user');
     if (stored) {
-      try { setUser(JSON.parse(stored)); } catch(e) { localStorage.removeItem('medvet_current_user'); }
+      try { setUser(JSON.parse(stored)); } catch(e) { localStorage.removeItem('onehealth_current_user'); }
     }
     setLoading(false);
   }, []);
 
-  const login = async (email, password) => {
-    try {
-      const response = await fetch('/api/auth/login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password }),
-      });
-
-      const data = await response.json();
-
-      if (data.success) {
-        setUser(data.user);
-        localStorage.setItem('medvet_current_user', JSON.stringify(data.user));
-        return { success: true, user: data.user };
-      } else {
-        return { success: false, error: data.error };
-      }
-    } catch (error) {
-      console.error('Login error:', error);
-      return { success: false, error: 'Network error. Please try again.' };
+  const login = (email, password) => {
+    const allUsers = [...MOCK_USERS.patients, ...MOCK_USERS.doctors, ...MOCK_USERS.admins];
+    const found = allUsers.find(u => u.email === email && u.password === password);
+    if (found) {
+      const userData = { ...found };
+      delete userData.password;
+      setUser(userData);
+      localStorage.setItem('onehealth_current_user', JSON.stringify(userData));
+      return { success: true, user: userData };
     }
-  };
-
-  const register = async (userData) => {
-    try {
-      const response = await fetch('/api/auth/register', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(userData),
-      });
-
-      const data = await response.json();
-
-      if (data.success) {
-        setUser(data.user);
-        localStorage.setItem('medvet_current_user', JSON.stringify(data.user));
-        return { success: true, user: data.user };
-      } else {
-        return { success: false, error: data.error };
-      }
-    } catch (error) {
-      console.error('Register error:', error);
-      return { success: false, error: 'Network error. Please try again.' };
-    }
+    return { success: false, error: 'Invalid email or password' };
   };
 
   const logout = () => {
     setUser(null);
-    localStorage.removeItem('medvet_current_user');
+    localStorage.removeItem('onehealth_current_user');
   };
 
   const getDashboardPath = (role) => {
@@ -78,7 +45,7 @@ export function AuthProvider({ children }) {
   };
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, register, logout, getDashboardPath }}>
+    <AuthContext.Provider value={{ user, loading, login, logout, getDashboardPath }}>
       {children}
     </AuthContext.Provider>
   );

@@ -72,7 +72,7 @@ const DOCTOR_ROUTE = [
 ];
 
 const MEDICINE_ROUTE = [
-  { lat: 19.0800, lng: 72.8700, label: 'MedVet Pharmacy Hub' },
+  { lat: 19.0800, lng: 72.8700, label: 'One Health Pharmacy Hub' },
   { lat: 19.0780, lng: 72.8725, label: 'Warehouse Gate' },
   { lat: 19.0760, lng: 72.8760, label: 'Main Highway' },
   { lat: 19.0740, lng: 72.8800, label: 'Distribution Center' },
@@ -104,7 +104,7 @@ function generateTransactionId() {
 // ── Initial State ────────────────────────────────────
 function getInitialState() {
   if (typeof window !== 'undefined') {
-    const saved = localStorage.getItem('medvet_live_demo');
+    const saved = localStorage.getItem('onehealth_live_demo');
     if (saved) {
       try { return JSON.parse(saved); } catch (e) { /* ignore */ }
     }
@@ -153,14 +153,14 @@ export function LiveDemoProvider({ children }) {
   // Persist state
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      localStorage.setItem('medvet_live_demo', JSON.stringify(state));
+      localStorage.setItem('onehealth_live_demo', JSON.stringify(state));
     }
   }, [state]);
 
   // Sync state across multiple tabs (e.g. Patient, Doctor, Admin open simultaneously)
   useEffect(() => {
     const handleStorageChange = (e) => {
-      if (e.key === 'medvet_live_demo') {
+      if (e.key === 'onehealth_live_demo') {
         if (e.newValue) {
           try {
             setState(JSON.parse(e.newValue));
@@ -515,7 +515,7 @@ export function LiveDemoProvider({ children }) {
   const resetDemo = useCallback(() => {
     if (locationIntervalRef.current) clearInterval(locationIntervalRef.current);
     if (medicineIntervalRef.current) clearInterval(medicineIntervalRef.current);
-    localStorage.removeItem('medvet_live_demo');
+    localStorage.removeItem('onehealth_live_demo');
     setState(getInitialState());
   }, []);
 

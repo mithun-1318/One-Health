@@ -136,7 +136,7 @@ export default function Chatbot() {
                 backdropFilter: 'blur(10px)',
               }}>🤖</div>
               <div>
-                <div style={{ fontWeight: 700, fontSize: '16px' }}>MedVet AI Assistant</div>
+                <div style={{ fontWeight: 700, fontSize: '16px' }}>One Health AI Assistant</div>
                 <div style={{ fontSize: '12px', opacity: 0.9, display: 'flex', alignItems: 'center', gap: '6px' }}>
                   <span style={{
                     width: '7px', height: '7px', borderRadius: '50%', background: '#4ade80',

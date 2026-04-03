@@ -60,7 +60,7 @@ export default function DashboardLayout({ children, sidebarItems }) {
           }}>🏥</div>
           {!sidebarCollapsed && (
             <div>
-              <div style={{ fontWeight: 800, fontSize: '16px', letterSpacing: '-0.02em' }}>MedVet</div>
+              <div style={{ fontWeight: 800, fontSize: '16px', letterSpacing: '-0.02em' }}>One Health</div>
               <div style={{ fontSize: '10px', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>One-Health</div>
             </div>
           )}

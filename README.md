@@ -32,7 +32,7 @@
 
 ## 🌐 Live Demo
 
-> **🔗 Production URL:** [https://one-health.vercel.app](https://one-health.vercel.app)
+> **🔗 Production URL:** https://one-health-71e7e1kes-mithun-1318s-projects.vercel.app/
 
 | Role | Email | Password |
 |------|-------|----------|
